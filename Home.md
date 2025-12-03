@@ -25,7 +25,7 @@ Here you can find most documentation and guides you may need.
 
 ## 💽 Client Data Structure
 
-Documentation for the main game client folders and configuration files.
+Documentation for the main game client folders and files, how to handle them and the recommended/available edition tools.
 
 ### Folders
 - [Character](./Client-Data-Character.md)
@@ -38,20 +38,21 @@ Documentation for the main game client folders and configuration files.
 - [Lensflare](./Client-Data-Lensflare.md)
 - [Monster](./Client-Data-Monster.md)
 - [NPC](./Client-Data-NPC.md)
-- [Script](./Client-Data-Script.md)
 - [Sky](./Client-Data-Sky.md)
 - [Sound](./Client-Data-Sound.md)
 - [Strip](./Client-Data-Strip.md)
 - [Terrain](./Client-Data-Terrain.md)
 - [Vehicle](./Client-Data-Vehicle.md)
 - [World](./Client-Data-World.md)
+- [Cash.SData](./Client-Data-Cash-SData.md)
 
-### Files
+### Text files
+- [Script](./Client-Data-Script.md)
 - [AutoStat_Mode.cfg](./Client-Data-AutoStat_Mode.md)
 - [BattleFieldMoveInfo_Client.ini](./Client-Data-BattleFieldMoveInfo_Client.md)
-- [Cash.SData](./Client-Data-Cash-SData.md)
-- [cl.tga](./Client-Data-cl-tga.md)
 - [Dungeon_MiniMap.cfg](./Client-Data-Dungeon_MiniMap.md)
 - [filter.txt](./Client-Data-filter-txt.md)
+- [sysmsg-uni.txt](./Client-Data-sysmsg-uni.md)
+- [WorldMap.cfg](./Client-Data-WorldMap.md)
 
 ---
