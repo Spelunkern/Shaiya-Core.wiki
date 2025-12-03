@@ -23,8 +23,35 @@ Here you can find most documentation and guides you may need.
 
 ---
 
-## 💬 Community
+## 💽 Client Data Structure
 
-- Discord:
+Documentation for the main game client folders and configuration files.
+
+### Folders
+- [Character](./Client-Data-Character.md)
+- [Cloak](./Client-Data-Cloak.md)
+- [Cursor](./Client-Data-Cursor.md)
+- [Effect](./Client-Data-Effect.md)
+- [Entity](./Client-Data-Entity.md)
+- [Interface](./Client-Data-Interface.md)
+- [Item](./Client-Data-Item.md)
+- [Lensflare](./Client-Data-Lensflare.md)
+- [Monster](./Client-Data-Monster.md)
+- [NPC](./Client-Data-NPC.md)
+- [Script](./Client-Data-Script.md)
+- [Sky](./Client-Data-Sky.md)
+- [Sound](./Client-Data-Sound.md)
+- [Strip](./Client-Data-Strip.md)
+- [Terrain](./Client-Data-Terrain.md)
+- [Vehicle](./Client-Data-Vehicle.md)
+- [World](./Client-Data-World.md)
+
+### Files
+- [AutoStat_Mode.cfg](./Client-Data-AutoStat_Mode.md)
+- [BattleFieldMoveInfo_Client.ini](./Client-Data-BattleFieldMoveInfo_Client.md)
+- [Cash.SData](./Client-Data-Cash-SData.md)
+- [cl.tga](./Client-Data-cl-tga.md)
+- [Dungeon_MiniMap.cfg](./Client-Data-Dungeon_MiniMap.md)
+- [filter.txt](./Client-Data-filter-txt.md)
 
 ---
