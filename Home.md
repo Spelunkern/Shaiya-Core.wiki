@@ -56,3 +56,49 @@ Documentation for the main game client folders and files, how to handle them and
 - [WorldMap.cfg](./Client-Data-WorldMap.md)
 
 ---
+
+## 🧩 Server Files Documentation
+
+Technical reference for core server executables, server side files and system data.
+
+### 🔌 Services (.exe)
+- [PSMServer_Mgr.exe](./ServerFile-PSMServer_Mgr.md)
+- [ps_dbAgent.exe](./ServerFile-ps_dbAgent.md)
+- [ps_game.exe](./ServerFile-ps_game.md)
+- [ps_gameLog.exe](./ServerFile-ps_gameLog.md)
+- [ps_login.exe](./ServerFile-ps_login.md)
+- [ps_session.exe](./ServerFile-ps_session.md)
+- [ps_userLog.exe](./ServerFile-ps_userLog.md)
+
+### 🧱 Server Libraries (.dll)
+- [sdev.dll](./ServerFile-sdev.md)
+- [sdev-db.dll](./ServerFile-sdev-db.md)
+- [sdev-login.dll](./ServerFile-sdev-login.md)
+
+### 📁 Data Folders
+- [Map](./ServerFolder-Map.md)
+- [Lua](./ServerFolder-Lua.md)
+- [AI](./ServerFolder-AI.md)
+
+### ⚙ Configuration Files (.ini)
+- [SequenceItemCreate.ini](./ServerFile-SequenceItemCreate.md)
+- [RewardItem.ini](./ServerFile-RewardItem.md)
+- [ObeliskWar.ini](./ServerFile-ObeliskWar.md)
+- [NpcQuest.ini](./ServerFile-NpcQuest.md)
+- [MobD.ini](./ServerFile-MobD.md)
+- [mob_ai.ini](./ServerFile-mob_ai.md)
+- [Map.ini](./ServerFile-Map.md)
+- [MapWar.ini](./ServerFile-MapWar.md)
+- [kr_string.DB](./ServerFile-kr_string.md)
+- [ChaoticSquare.ini](./ServerFile-ChaoticSquare.md)
+- [GuildHouse.ini](./ServerFile-GuildHouse.md)
+
+### 🗃 Server Game Data (.SData)
+- [SetItem.SData](./ServerFile-SetItem-SData.md)
+- [NpcQuest.SData](./ServerFile-NpcQuest-SData.md)
+- [KillStatus.SData](./ServerFile-KillStatus-SData.md)
+- [ItemRemake4.ini](./ServerFile-ItemRemake4.md)
+- [ItemRemake5.ini](./ServerFile-ItemRemake5.md)
+- [ItemEnchant.ini](./ServerFile-ItemEnchant.md)
+
+---
